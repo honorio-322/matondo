@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="X-UA-compatible" content="IE-edge">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Bitcion e sua influencia</title>
+</head>
+<body>
+     <nav class="menu">
+         <ul>
+             <li><a href="#inicio">inicio
+             </a></li>
+             <li>
+                 <a href="#conteudo">conteudo
+                 </a>
+             </li>
+             <li>
+                 <a href="#galeria">galeria
+                 </a>
+             </li>
+             <li>
+                 <a href="#lembretes">orientaçôes
+                 </a>
+             </li>
+         </ul>
+     </nav>
+     <header id="inicio">
+         <h1>Bitcoin no mundo</h1>
+         <p>A influencia da moeda digital no cenário gobal</p>
+     </header>
+     <section class="conteudo" id="conteudo">
+         <h2>O que é Bitcoin</h2>
+         <p>
+             O Bitcoin é uma moeda digital descentralizada criada para permitir transações financieras sem a nessecidade de intermediario como bancos
+         </p>
+         <h2>Ifluencia do Bitcoin no mundo</h2>
+         <p>O Bitcoin tem ifluenciado a economia glogal,promovendo inovação tecnologica,inclusão financiera e novas formas de investimento
+         </p>
+     </section>
+     <section class="galeria" id="galeria">
+         <h2>galeria</h2>
+         <div class="imagens" style="display: inline; max-width: 100%; border-radius: 20px;" >
+             <img src="IMG/bitcoin-btc-1024x574.png" width="100%">
+             <img src="IMG/shutterstock_1698227716-1536x1024.jpg" width="100%">
+             <img src="IMG/shutterstock_2536403887-scaled.jpg" width="100%">
+         </div>
+     </section>
+<section class="lembretes" id="lembretes">
+    <h2>orientaçôes ao utilisador</h2>
+    <div class="lembrete animado">
+        <span class="icone"></span>
+            <div>
+                <h3>Educação financiera</h3>
+                <p>compreender o funcionamento do Bitcoin é essencial antes de qualquer posicionamento ou decição.</p>
+            </div>
+    </div>
+    <div class="lembrete animado">
+        <span class="icone"></span>
+        <div>
+            <h3>Análise e respponsabilidade</h3>
+            <P>Avalie riscos,volatilidade e impactos económicos antes de envolver-se com ativos digitais.</P>
+        </div>
+    </div>
+<div class="lembrete animado">
+    <span class="icone"></span>
+    <div>
+        <h3>Sengurança Digital</h3>
+        <p>protja seus dados e utilise plataformas confiáveis para garantir uma experiencia segura.</p>
+    </div>
+</div>
+</section>
+<footer>
+    <p> site informativo sobre Bitcoin</p>
+</footer>
+<script>
+    const link=
+    document.querySelectorAll("nav a");
+    for (const link of link) {link.addEventlistener(click,function(e){
+        e.preventdefault();
+        const id =
+        this.getAttribute("href").substring(1);document.getElementById(id).scrollIntoView({behavior:"smooth"}); }); }
+</script>
+</body>
+</html>

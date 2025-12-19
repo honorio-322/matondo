@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: white;
+    color: #333;
+    scroll-behavior: smooth;
+}
+.menu{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: orange;
+    z-index: 1000;
+    padding: 10px 0;
+}
+.menu ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+.menu a:hover{
+    color: #ffebcc;
+}
+header,section{
+    padding-top: 60px;
+}
+header{
+    text-align: center;
+    padding: 100px 20px 40px 20px;
+    background-color: #fff8f0;
+}
+header h1{
+    color: orange;
+    margin-bottom: 15px;
+}
+header p{
+    font-size: 1.2em;
+}
+.conteudo h2 {
+color: orange;
+margin-bottom: 10px;
+}
+.conteudo p{
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.galeria{
+    padding: 30px;
+    background-color: #f9f9f9;
+}
+.galeria h2{
+    color: orange;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.imagems {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.imagems img{
+    width: 250px;
+    border-radius: 8px;
+    transition: transform 0.3s;
+} 
+.imagems img:hover{
+    transform: scale(1.05);
+}
+.lembretes{
+    padding: 30px;
+}
+.lembretes h2{
+    color: orange;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.lembrete{
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    border: 2px solid orange;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fff8f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.lembrete:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(225,165,0,0.3);
+}
+.icone{
+    font-size: 32px;
+}
+.lembrete h3{
+    color:orange;
+    margin-bottom: 8px;
+}
+.lembrete p{
+    color:#333;
+    line-height: 1.5;
+}
+.animado{
+    animation: aparecer 0.8s ease-in-out;
+}
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+footer{
+    background-color: orange;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+@media( max-whidth:600px){
+    .imagems img{
+        width: 100%;
+    }
+    .lembrete{
+        flex-direction: column;
+    }
+    .menu ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+
+
